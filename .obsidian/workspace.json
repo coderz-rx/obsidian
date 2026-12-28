@@ -29,14 +29,29 @@
               "state": {
                 "file": "知识库/openclaw/每日复盘/2026/12/2026-12-24.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "2026-12-24"
             }
+          },
+          {
+            "id": "0211fe04ac8430ba",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.16.2"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -198,7 +213,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fcc66042b297e07b",
+  "active": "0211fe04ac8430ba",
   "lastOpenFiles": [
     "知识库/投资/个人交易记录/2026-12.md",
     "知识库/投资/大盘基本情况记录/2026-12.md",
