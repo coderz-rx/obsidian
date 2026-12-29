@@ -4,30 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "daac66a824e144a1",
+        "id": "db2f12a477a8b267",
         "type": "tabs",
         "children": [
           {
-            "id": "fb6b58a14a9898ed",
+            "id": "5af74ea5a6a9d010",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "知识库/openclaw/每日复盘/2026/11/2026-11-11.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-11-11"
-            }
-          },
-          {
-            "id": "fcc66042b297e07b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "知识库/openclaw/每日复盘/2026/12/2026-12-24.md",
+                "file": "知识库/投资/个人交易记录/2026-12.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,23 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-24"
-            }
-          },
-          {
-            "id": "0211fe04ac8430ba",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "版本说明 1.16.2"
+              "title": "2026-12"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -213,8 +186,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0211fe04ac8430ba",
+  "active": "5af74ea5a6a9d010",
   "lastOpenFiles": [
+    "知识库/openclaw/每日复盘/2026/12/2026-12-29.md",
+    "知识库/openclaw/每日复盘/2026/11/2026-11-11.md",
+    "知识库/openclaw/每日复盘/2026/12/2026-12-24.md",
     "知识库/openclaw/每日复盘/2026/12/2026-12-21~2026-12-27 周复盘.md",
     "知识库/openclaw/每日复盘/2026/12/2026-12-27.md",
     "知识库/openclaw/每日复盘/2026/12/2026-12-26.md",
@@ -238,9 +214,6 @@
     "知识库/openclaw/每日复盘/2026/12/2026-12-07.md",
     "知识库/openclaw/每日复盘/2026/12/2026-11-30~2026-12-06 周复盘.md",
     "知识库/openclaw/每日复盘/2026/12/2026-12-02.md",
-    "知识库/openclaw/每日复盘/2026/12/2026-12-06.md",
-    "知识库/openclaw/每日复盘/2026/12/2026-12-05.md",
-    "知识库/openclaw/每日复盘/2026/11/2026年11月 月度复盘.md",
     "知识库/openclaw/每日复盘/2026/12",
     "知识库/技术/AI/经验总结",
     "知识库/投资/交易复盘/2026年月度复盘记录",
